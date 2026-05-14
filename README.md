@@ -10,6 +10,7 @@ A repository of public datasets related to shipping and delivery with emphasis o
 * [Fashion and Beauty Supply Chain Analysis](https://www.kaggle.com/datasets/harshsingh2209/supply-chain-analysis/data)
 * [DataCo Supply Chain for Big Data Analysis](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
 * [Russian Air Cargo Dataset](https://www.kaggle.com/datasets/vitaliymalcev/russian-passenger-air-service-20072020)
+* [Packrift Packaging Optimization Benchmark Corpus](https://packrift.github.io/packaging-optimization-benchmark-corpus/dataset-metadata.html)
 * [Starbucks Locations Worldwide](https://www.kaggle.com/datasets/starbucks/store-locations)
 
 ## The UPS API - a great source of realworld data
