@@ -8,7 +8,7 @@ A repository of public datasets related to shipping and delivery with emphasis o
 * [Brazilian E-Commerce Public Dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
 * [Supply Chain Shipment Pricing Data](https://www.kaggle.com/datasets/divyeshardeshana/supply-chain-shipment-pricing-data)
 * [Fashion and Beauty Supply Chain Analysis](https://www.kaggle.com/datasets/harshsingh2209/supply-chain-analysis/data)
-* [DataCo Supply Chain for Big Data Analysis](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
+* [DataCo Supply Chain for Big Data Analysis](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis) — ⚠️ if predicting `Late_delivery_risk`: the label is computed from the shipping-days columns, so models that include them score ~97% by construction (the honest at-order-time baseline is ~69%); see this [audit with reproduction scripts](https://github.com/ipezygj/dataco-late-delivery-audit)
 * [Russian Air Cargo Dataset](https://www.kaggle.com/datasets/vitaliymalcev/russian-passenger-air-service-20072020)
 * [Starbucks Locations Worldwide](https://www.kaggle.com/datasets/starbucks/store-locations)
 
@@ -29,7 +29,7 @@ A repository of public datasets related to shipping and delivery with emphasis o
 * [Supply Chain Shipment Price Data Analysis](https://www.kaggle.com/code/divyeshardeshana/supply-chain-shipment-price-data-analysis/notebook)
 * [Supply Chain Shipment Type Prediction](https://www.kaggle.com/code/gcdatkin/supply-chain-shipment-type-prediction#Results)
 * [Data Analysis- Supply Chain Optimization](https://www.kaggle.com/code/gelarerouzbahani/data-analysis-supply-chain-optimization)
-* [Shipment Duration prediction and Estimating Late Delivery Risk](https://www.kaggle.com/code/sukanthen/e-commerce-multi-output-models-project-cse07)
+* [Shipment Duration prediction and Estimating Late Delivery Risk](https://www.kaggle.com/code/sukanthen/e-commerce-multi-output-models-project-cse07) — note: this notebook's ~97.7% accuracy uses the label-derived day columns (see the DataCo caveat above)
 
 ## Route Optimization: The Traveling Salesman Problem
 * [TSP Introduction with Python](https://medium.com/@marioskokmotos2/the-travelling-salesman-problem-an-implementation-in-python-d2b87e48b9d9)
@@ -51,7 +51,7 @@ A repository of public datasets related to shipping and delivery with emphasis o
 * https://www.kaggle.com/datasets/omnamahshivai/dataset-delayed-shipments-outd-avt2-t2-sep052019
 * https://www.kaggle.com/datasets/rajashrideka/package-delivery-dataset
 * https://www.kaggle.com/datasets/mikoajfish99/port-of-los-angeles
-* https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
+* https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis (see the leakage caveat in the DataCo entry above)
 * https://www.kaggle.com/datasets/shashwatwork/ecommerce-data
 * https://www.kaggle.com/datasets/zusmani/pakistans-largest-ecommerce-dataset
 * https://www.kaggle.com/datasets/muzammalnawaz/container-tracking-data-set
