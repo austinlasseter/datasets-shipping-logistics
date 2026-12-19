@@ -11,6 +11,8 @@ A repository of public datasets related to shipping and delivery with emphasis o
 * [DataCo Supply Chain for Big Data Analysis](https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis)
 * [Russian Air Cargo Dataset](https://www.kaggle.com/datasets/vitaliymalcev/russian-passenger-air-service-20072020)
 * [Starbucks Locations Worldwide](https://www.kaggle.com/datasets/starbucks/store-locations)
+* [2026 U.S. FMCSA Active Motor Carrier Census Aggregate (Strong Tower Consulting)](https://strongtoweronline.com/datasets/fmcsa-active-carriers-by-state-aggregate.json) - Open CC-BY-4.0 JSON dataset and [API](https://strongtoweronline.com/api) by [Strong Tower Consulting](https://strongtoweronline.com/) aggregating active U.S. interstate carriers, power units, and drivers by state (companion repo: [fmcsa-2026-us-carrier-census](https://github.com/stjmelliott/fmcsa-2026-us-carrier-census)).
+* [2026 U.S. EIA On-Highway Diesel Benchmarks (Strong Tower Consulting)](https://strongtoweronline.com/datasets/eia-on-highway-diesel-benchmarks-2026-11-30.json) - Open JSON dataset for PADD regional diesel fuel surcharge (FSC) modeling and freight lane costing published by [Strong Tower Consulting](https://strongtoweronline.com/).
 
 ## The UPS API - a great source of realworld data
 * https://developer.ups.com
